@@ -253,6 +253,9 @@ function store_html($ref, $lead = '') {
     echo '</div></div>';
 }
 
+// AI の窓口（knintei_mcp.php）から部品として読み込まれたときは、ここで止める（画面は出さない）
+if (defined('KNINTEI_AS_LIBRARY')) { return; }
+
 // ---- ルーティング ---------------------------------------------------------
 $path = isset($_SERVER['PATH_INFO']) ? $_SERVER['PATH_INFO'] : '/';
 $path = rtrim($path, '/');

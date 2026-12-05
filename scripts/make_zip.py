@@ -26,6 +26,7 @@ def main() -> int:
         (ROOT / "php" / "LICENSE", "LICENSE"),
         (ROOT / "php" / "README.md", "README.md"),
         (ROOT / "php" / "knintei.php", "knintei.php"),
+        (ROOT / "php" / "knintei_mcp.php", "knintei_mcp.php"),
         (data / "knintei.sqlite", "knintei_data/knintei.sqlite"),
         (data / ".htaccess", "knintei_data/.htaccess"),
         (ROOT / "outputs" / "knintei_1200x630.png", "images/ogp/knintei.png"),
