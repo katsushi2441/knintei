@@ -93,4 +93,4 @@ python3 scripts/selftest.py       # 画面を実際に叩いて中身を見る�
 
 ■ 同梱
 
-knintei.php ／ knintei_data/knintei.sqlite ／ 調査項目データ（items.json・details.json）／ データ取得・検算・自己テストのPython ／ OGP画像 ／ README ／ LICENSE（MIT）／ データの出どころと踏んだ罠の記録（docs/DATA.md）
+knintei.php ／ knintei_mcp.php（AI の窓口）／ knintei_data/knintei.sqlite ／ 調査項目データ（items.json・details.json）／ データ取得・検算・自己テストのPython ／ OGP画像 ／ README ／ LICENSE（MIT）／ データの出どころと踏んだ罠の記録（docs/DATA.md）
